@@ -11,6 +11,8 @@ Name | Role
 @Yacine | Team member/developer
 
 
+**Goals and Expectations**
+
 **Git workflow** - contribution guide
 
 **Coding Guidelines** - a style guide to ensure consistency in codebase
