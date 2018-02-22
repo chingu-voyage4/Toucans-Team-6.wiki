@@ -24,7 +24,7 @@ Clone the landing page of the [Traveller](http://www.traveller.com.au) website
 
    **Standups** will be used to track progress on our project, and will be issued daily.
    - What I did today?
-   - What I’m working on tomorrow?
+   - What am I working on tomorrow?
    - Is there anything blocking my path? (ex. I need to learn x, I don’t understand y)
 - Help each other learn and improve; work together to complete our project. 
 - Approach disagreements respectfully
