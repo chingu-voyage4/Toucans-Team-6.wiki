@@ -1,0 +1,18 @@
+Welcome to the Toucans-Team-6 wiki!
+
+***
+
+## Team members and roles
+Name | Role
+--- | ---
+@Jemimah O. | Project manager/developer
+@David Wachira | Team member/developer
+@Mufasa | Team member/developer
+@Yacine | Team member/developer
+
+
+**Git workflow** - contribution guide
+
+**Coding Guidelines** - a style guide to ensure consistency in codebase
+
+**Some Useful Resources**
