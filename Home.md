@@ -11,7 +11,9 @@ Name | Role
 @Yacine | Team member/developer
 
 
-**Goals and Expectations**
+***
+
+**Goals and Expectations** - Team expectations and values
 
 **Git workflow** - contribution guide
 
