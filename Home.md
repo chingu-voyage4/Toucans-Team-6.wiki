@@ -15,8 +15,8 @@ Name | Role
 
 **[Goals and Expectations](https://github.com/chingu-voyage4/Toucans-Team-6/wiki/Goals-and-Expectations)** - Team expectations and values
 
-**Git workflow** - contribution guide
+**[Git workflow](https://github.com/chingu-voyage4/Toucans-Team-6/wiki/Git-Workflow)** - contribution guide
 
-**Coding Guidelines** - a style guide to ensure consistency in codebase
+**[Coding Guidelines](https://github.com/chingu-voyage4/Toucans-Team-6/wiki/Coding-Guidelines)** - a style guide to ensure consistency in codebase
 
-**Some Useful Resources**
+**[Some Useful Resources](https://github.com/chingu-voyage4/Toucans-Team-6/wiki/Some-Useful-Resources)**
