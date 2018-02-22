@@ -13,7 +13,7 @@ Name | Role
 
 ***
 
-**Goals and Expectations** - Team expectations and values
+**[Goals and Expectations](https://github.com/chingu-voyage4/Toucans-Team-6/wiki/Goals-and-Expectations)** - Team expectations and values
 
 **Git workflow** - contribution guide
 
