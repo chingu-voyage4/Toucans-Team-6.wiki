@@ -32,9 +32,9 @@ Clone the landing page of the [Traveller](http://www.traveller.com.au) website
    
 ## Our Tools and Workflow
 #### Communication
-**Slack:** for messaging and sharing small snippets of code
+Slack: for messaging and sharing small snippets of code
 
-**Google Hangouts:** for screen sharing and pair programming
+Google Hangouts: for screen sharing and pair programming
 
 #### Code sharing and versioning
 GitHub/git
