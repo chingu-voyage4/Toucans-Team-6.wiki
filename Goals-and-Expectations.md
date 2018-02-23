@@ -18,8 +18,7 @@ Clone the landing page of the [Traveller](http://www.traveller.com.au) website
 ### The Stack
 - HTML5
 - CSS3
-   - Flexbox
-   - Grid
+   - Materialize
    - SASS/SCSS
 - JavaScript
    - jQuery (if needed)  
