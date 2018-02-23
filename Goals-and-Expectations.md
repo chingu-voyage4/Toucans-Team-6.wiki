@@ -10,7 +10,11 @@ Clone the landing page of the [Traveller](http://www.traveller.com.au) website
    
    **[Schedule](https://github.com/Chingu-cohorts/voyage-wiki/wiki/Voyage-Tier1-Schedule)**
  
- 
+### Learning Goals
+- Responsive design
+- Work in a team 
+
+
 ### The Stack
 - HTML5
 - CSS3
