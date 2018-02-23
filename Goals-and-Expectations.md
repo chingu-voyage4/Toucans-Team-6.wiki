@@ -20,7 +20,7 @@ Clone the landing page of the [Traveller](http://www.traveller.com.au) website
 - CSS3
    - Flexbox
    - Grid
-   - SASS/SCSS preprocessor
+   - SASS/SCSS
 - JavaScript
    - jQuery (if needed)  
 
