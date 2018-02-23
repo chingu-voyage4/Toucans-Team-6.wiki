@@ -42,4 +42,4 @@ GitHub/git
    - [Contribution guidelines](https://github.com/chingu-voyage4/Toucans-Team-6/wiki/Git-Workflow)
 
 #### Project Management and Issue Tracking
-Waffle.io
+[Waffle.io](https://waffle.io/chingu-voyage4/Toucans-Team-6)
