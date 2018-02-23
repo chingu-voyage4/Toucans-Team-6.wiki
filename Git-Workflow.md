@@ -1,5 +1,7 @@
 _Content on this page is based on [the chingu voyage-wiki](https://github.com/Chingu-cohorts/voyage-wiki/wiki/ProjSetup-Git-Workflow), with very few modifications._
 
+***
+
 ## Working / Development / Master Branch Workflow
 
 ### Git Branches
