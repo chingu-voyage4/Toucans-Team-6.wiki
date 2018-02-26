@@ -9,8 +9,8 @@ _Content on this page is based on [the chingu voyage-wiki](https://github.com/Ch
 We're using a three level hierarchy of branches.
 
 - *_working branches_*: Individual branches created by each developer when
-they are working on changes and bug fixes. We'll use five (5) branch types:
-bug, feature, fix, refactor and style; after the type comes the name e.g feature/course-review.
+they are working on changes and bug fixes. We'll use four (4) branch types:
+bug, feature, refactor and style; after the type comes the name e.g feature/course-review.
 - development: Everyone works on their tasks in working branches, which are then pulled into this branch. All code pulled here must be tested and undergo peer review as part of the PR process.
 - master: Code from the development branch will be merged into master once the project tasks are completed and code is bug-free. Our landing page will be hosted from this branch.
 
